@@ -1,0 +1,15 @@
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\bin\Debug\SGL_TransAndinaCargo.exe.config
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\bin\Debug\SGL_TransAndinaCargo.exe
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\bin\Debug\SGL_TransAndinaCargo.pdb
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.csproj.AssemblyReference.cache
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form1.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Properties.Resources.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.csproj.GenerateResource.cache
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.csproj.CoreCompileInputs.cache
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.exe
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.pdb
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form2.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form3.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form4.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form5.resources
+C:\Users\frodo\Documents\Astral\C#\Proyecto Final\SGL_TransAndinaCargo\SGL_TransAndinaCargo\obj\Debug\SGL_TransAndinaCargo.Form6.resources
